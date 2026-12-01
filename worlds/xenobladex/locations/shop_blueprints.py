@@ -75,6 +75,7 @@ Data("Archetype Psylans", rules=["Blade License", "FNet"], depends=["Chapter 1"]
 Data("Archetype Launchers", rules=["Blade License", "FNet", "Lvl 30"], depends=["Chapter 3"]),
 # Telethia Stem Cell, Infinite Telethia Pen, Telethia Mirror, Levitath Sun Bead
 Data("Advanced Archetype Psylans", rules=["Blade License", "FNet", "Lvl 41"], depends=["Chapter 3"]),
+# Following armor is unlocked from milsaardi enemy drops
 # Dagahn's Adamant Band, Goetia's Black Heel, Obsidian Fragment, Giant Cinicula Jaw, Progen Hoof Seal
 Data("Masterstroke Glaive", rules=["Blade License", "FNet", "Lvl 41"], depends=["Chapter 8"]),
 # Dagahn's Adamant Band, Goetia's Black Heel, Obsidian Fragment, Giant Cinicula Jaw, Progen Hoof Seal
@@ -111,8 +112,8 @@ Data("Masterstroke Lightblade", rules=["Blade License", "FNet", "Lvl 41"], depen
 Data("Masterstroke Lightblade II", rules=["Blade License", "FNet", "Lvl 41"], depends=["Chapter 8"]),
 # Ryyz's Silver Piercings, Goetia's Black Heel, Quality Scale, Hidden Cantor Hoard, Active Cells
 Data("Original Assailer", rules=["Blade License", "FNet", "Lvl 90"], depends=["Chapter 8"]),
-# Ryyz's Silver Piercings, Goetia's Black Heel, Quality Scale, Hidden Cantor Hoard, Active Cells
-Data("Masterstroke Raidrifle", rules=["Blade License", "FNet", "Lvl 90"], depends=["Chapter 8"]),
+# Ryyz's Silver Piercings, Goetia's Black Heel, Quality Scale, Hidden Cantor Hoard, Active Cells, "Lvl 30"
+Data("Masterstroke R3idrifle", rules=["Blade License", "FNet", "Lvl 90"], depends=["Chapter 8"]),
 # Ryyz's Silver Piercings, Goetia's Black Heel, Quality Scale, Hidden Cantor Hoard, Active Cells
 Data("Original Dyads", rules=["Blade License", "FNet", "Lvl 90"], depends=["Chapter 8"]),
 # Ryyz's Silver Piercings, Goetia's Black Heel, Quality Scale, Hidden Cantor Hoard, Active Cells
@@ -158,161 +159,162 @@ Data("3280", valid=False),
 # Telethia Stem Cell, Infinite Telethia Pen, Telethia Mirror, Levitath Sun Bead
 Data("3281", valid=False),
 # Telethia Mirror, Vibrant Plume, Quality Pelt, Supple Leather, Fleecy Fur
-Data("Six Stars Ritual Bodywear", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Six Stars Ritual Bodywear", rules=["Blade License", "FNet", "Lvl 30"], depends=["Chapter 3"]),
 # Telethia Mirror, Vibrant Plume, Quality Pelt, Supple Leather, Fleecy Fur
-Data("Six Stars Ritual Band R", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Six Stars Ritual Band R", rules=["Blade License", "FNet", "Lvl 30"], depends=["Chapter 3"]),
 # Telethia Mirror, Vibrant Plume, Quality Pelt, Supple Leather, Fleecy Fur
-Data("Six Stars Ritual Band L", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Six Stars Ritual Band L", rules=["Blade License", "FNet", "Lvl 30"], depends=["Chapter 3"]),
 # Telethia Mirror, Vibrant Plume, Quality Pelt, Supple Leather, Fleecy Fur
-Data("Six Stars Ritual Legwear", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Six Stars Ritual Legwear", rules=["Blade License", "FNet", "Lvl 30"], depends=["Chapter 3"]),
 # Telethia Emerald, Telethia Stem Cell, Metal Xeno Chain, Warrior Race's Seal
-Data("Supercivilization Attire", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Supercivilization Attire", rules=["Blade License", "FNet", "Lvl 39"], depends=["Chapter 3"]),
 # Telethia Emerald, Telethia Stem Cell, Metal Xeno Chain, Warrior Race's Seal
-Data("Elite Supercivilization Attire", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Elite Supercivilization Attire", rules=["Blade License", "FNet", "Lvl 39"], depends=["Chapter 3"]),
 # Infinite Telethia Pen, Telethia Mirror, Mephite Ear Hair, Sharp Ear
-Data("Black Bunnyband", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Black Bunnyband", rules=["Blade License", "FNet", "Lvl 30"], depends=["Chapter 3"]),
 # Telethia Emerald, Telethia Stem Cell, Metal Xeno Chain, Levitath Feather
-Data("Red Bunnyband", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Red Bunnyband", rules=["Blade License", "FNet", "Lvl 43"], depends=["Chapter 3"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("White Bunnyband", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("White Bunnyband", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("Bunnytop", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Bunnytop", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("Bunnycuff R", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Bunnycuff R", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("Bunnycuff L", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Bunnycuff L", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("Bunnyhoppers", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Bunnyhoppers", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("Bunnybod", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Bunnybod", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("Bunnylink R", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Bunnylink R", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
 # Telethia Ring, Telethia Emerald, Telethia Stem Cell, Ryyz's Silver Piercings, Lucky Rainbow Whisk, Fleecy Fur
-Data("Bunnylink L", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Bunnylink L", rules=["Blade License", "FNet", "Lvl 31"], depends=["Chapter 8"]),
+# Following armor is unlocked after chapter 12
 # Silver Yggralith Nut, Slimy Tongue, Broken Pincer
-Data("Reginal Comm", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Reginal Comm", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Silver Yggralith Nut, Slimy Tongue, Broken Pincer
-Data("Reginal Plastron", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Reginal Plastron", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Silver Yggralith Nut, Slimy Tongue, Broken Pincer
-Data("Reginal Bangle R", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Reginal Bangle R", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Silver Yggralith Nut, Slimy Tongue, Broken Pincer
-Data("Reginal Bangle L", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Reginal Bangle L", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Silver Yggralith Nut, Slimy Tongue, Broken Pincer
-Data("Reginal Cords", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Reginal Cords", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Nut, Silver Yggralith Nut, Ornate Progen Horn
-Data("Regal Comm", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Regal Comm", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Nut, Silver Yggralith Nut, Ornate Progen Horn
-Data("Regal Plastron", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Regal Plastron", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Nut, Silver Yggralith Nut, Ornate Progen Horn
-Data("Regal Bangle R", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Regal Bangle R", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Nut, Silver Yggralith Nut, Ornate Progen Horn
-Data("Regal Bangle L", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Regal Bangle L", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Nut, Silver Yggralith Nut, Ornate Progen Horn
-Data("Regal Cords", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Regal Cords", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone
-Data("Infinite Comm", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Infinite Comm", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone
-Data("Infinite Plastron", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Infinite Plastron", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone
-Data("Infinite Bangle R", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Infinite Bangle R", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone
-Data("Infinite Bangle L", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Infinite Bangle L", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone
-Data("Infinite Cords", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("Infinite Cords", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Heart, Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone, Unlucky Black Whisker
-Data("True Comm", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("True Comm", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Heart, Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone, Unlucky Black Whisker
-Data("True Plastron", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("True Plastron", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Heart, Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone, Unlucky Black Whisker
-Data("True Bangle R", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("True Bangle R", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Heart, Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone, Unlucky Black Whisker
-Data("True Bangle L", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("True Bangle L", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Golden Yggralith Heart, Yggralith Gold, Noble Yggralith Scale, Dagahn's Adamant Band, Fossilized Bone, Unlucky Black Whisker
-Data("True Cords", rules=["Blade License", "FNet"], depends=["Chapter 1"]),
+Data("True Cords", rules=["Blade License", "FNet", "Lvl 60"], depends=["Chapter 12"]),
 # Dialek Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SRM-USP140SA Hexad-Partican", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP140SA Hexad-Partican", rules=["Blade License", "Miranium 10", "Lvl 54"], depends=["Two Peas in a Pod"]),
 # Tempus Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SRM-USP160SA Hexad-Partican", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP160SA Hexad-Partican", rules=["Blade License", "Miranium 20", "Lvl 54"], depends=["Chapter 9", "Two Peas in a Pod"]),
 # Libertas Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SRM-USP180SA Hexad-Partican", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP180SA Hexad-Partican", rules=["Blade License", "Miranium 30", "Lvl 54"], depends=["Chapter 12", "Two Peas in a Pod"]),
 # Dialek Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SRM-USP240SA Zenith-Cannon", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP240SA Zenith-Cannon", rules=["Blade License", "Miranium 10", "Lvl 54"], depends=["Chapter 12"]),
 # Tempus Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SRM-USP260SA Zenith-Cannon", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP260SA Zenith-Cannon", rules=["Flight Module", "Miranium 20", "Lvl 54", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SRM-USP280SA Zenith-Cannon", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP280SA Zenith-Cannon", rules=["Blade License", "Miranium 30", "Lvl 54"], depends=["Chapter 12", "The Nopon Heir"]),
 # Dialek Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SRM-USP340GG Zweihand-Q", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP340GG Zweihand-Q", rules=["Blade License", "Miranium 10", "Lvl 54"], depends=["Chapter 12"]),
 # Tempus Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SRM-USP360GG Zweihand-Q", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP360GG Zweihand-Q", rules=["Blade License", "Miranium 20", "Lvl 54", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SRM-USP380GG Zweihand-Q", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP380GG Zweihand-Q", rules=["Blade License", "Miranium 30", "Lvl 54"], depends=["Chapter 12", "To Serve Nopon"]),
 # Dialek Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SRM-USP440ME Trident-Anchor", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP440ME Trident-Anchor", rules=["Blade License", "Miranium 10", "Lvl 54"], depends=["Chapter 12"]),
 # Tempus Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SRM-USP460ME Trident-Anchor", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP460ME Trident-Anchor", rules=["Blade License", "Miranium 20", "Lvl 54", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SRM-USP480ME Trident-Anchor", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP480ME Trident-Anchor", rules=["Blade License", "Miranium 30", "Lvl 54"], depends=["Chapter 12", "The Lurker"]),
 # Dialek Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SSM-USP540GG Electric-Flood", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SSM-USP540GG Electric-Flood", rules=["Blade License", "Miranium 10", "Lvl 54"], depends=["Chapter 12"]),
 # Tempus Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SSM-USP560GG Electric-Flood", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SSM-USP560GG Electric-Flood", rules=["Blade License", "Miranium 20", "Lvl 54", "Mechanical 5"], depends=["Chapter 9", "Divine Roost"]),
 # Libertas Glyph, Eerie Lightning Tentacle, Damask Metal, All-Purpose Plug
-Data("SSM-USP580GG Electric-Flood", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SSM-USP580GG Electric-Flood", rules=["Blade License", "Miranium 30", "Lvl 54"], depends=["Chapter 12", "Fitting In"]),
 # Dialek Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SSM-USP640ME Voltaic-Tusk", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SSM-USP640ME Voltaic-Tusk", rules=["Blade License", "Miranium 10", "Lvl 54"], depends=["Chapter 12"]),
 # Tempus Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SSM-USP660ME Voltaic-Tusk", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SSM-USP660ME Voltaic-Tusk", rules=["Blade License", "Miranium 20", "Lvl 54", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Eerie Lightning Tentacle, Damask Metal, Tempered Blade Module
-Data("SSM-USP680ME Voltaic-Tusk", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SSM-USP680ME Voltaic-Tusk", rules=["Blade License", "Miranium 30", "Lvl 54"], depends=["Chapter 12", "Slovitys Revenge"]),
 # Dialek Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP740SA Antimatter-R", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP740SA Antimatter-R", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP760SA Antimatter-R", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP760SA Antimatter-R", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP780SA Antimatter-R", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP780SA Antimatter-R", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Serial Thriller"]),
 # Dialek Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SRM-USP840SA G-Piledriver", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP840SA G-Piledriver", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SRM-USP860SA G-Piledriver", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP860SA G-Piledriver", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SRM-USP880SA G-Piledriver", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP880SA G-Piledriver", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Mia is Missing!"]),
 # Dialek Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP940GG Dragoon-Lance", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP940GG Dragoon-Lance", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP960GG Dragoon-Lance", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP960GG Dragoon-Lance", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP980GG Dragoon-Lance", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP980GG Dragoon-Lance", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Plans of Attack"]),
 # Dialek Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SRM-USP1040GG Drone-Storm", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP1040GG Drone-Storm", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SRM-USP1060GG Drone-Storm", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP1060GG Drone-Storm", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SRM-USP1080GG Drone-Storm", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP1080GG Drone-Storm", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Fathers and Sons"]),
 # Dialek Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SSM-USP1140SA Deus-Crusher", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SSM-USP1140SA Deus-Crusher", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SSM-USP1160SA Deus-Crusher", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SSM-USP1160SA Deus-Crusher", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SSM-USP1180SA Deus-Crusher", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SSM-USP1180SA Deus-Crusher", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Lionhearted"]),
 # Dialek Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SSM-USP1240ME Barrage-Cloak", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SSM-USP1240ME Barrage-Cloak", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SSM-USP1260ME Barrage-Cloak", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SSM-USP1260ME Barrage-Cloak", rules=["Blade License", "Miranium 20", "Lvl 41", "Biological 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SSM-USP1280ME Barrage-Cloak", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SSM-USP1280ME Barrage-Cloak", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "A Present for Hope"]),
 # Dialek Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP1340SA Detonation-F", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SRM-USP1340SA Detonation-F", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP1360SA Detonation-F", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SRM-USP1360SA Detonation-F", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Quality Crank
-Data("SRM-USP1380SA Detonation-F", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SRM-USP1380SA Detonation-F", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Brotherly Love"]),
 # Dialek Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SSM-USP1440SA Megaflame-B", rules=["Blade License", "Miranium 10"], depends=["Chapter 12"]),
+Data("SSM-USP1440SA Megaflame-B", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SSM-USP1460SA Megaflame-B", rules=["Blade License", "Miranium 20"], depends=["Chapter 1"]),
+Data("SSM-USP1460SA Megaflame-B", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 4"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SSM-USP1480SA Megaflame-B", rules=["Blade License", "Miranium 30"], depends=["Chapter 1"]),
+Data("SSM-USP1480SA Megaflame-B", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Definian Downfall"]),
 # Vasara War Medal, Crude Neilnail Mask, Xe-dom Crimson Crest, Ancient Armor, Advanced Chamber,  Xe-dom Hand
 Data("91", valid=False),
 # Rexoskell Sucker, Crude Neilnail Mask, Xe-dom Crimson Crest, Ancient Armor, Advanced Crank,  Xe-dom Hand
