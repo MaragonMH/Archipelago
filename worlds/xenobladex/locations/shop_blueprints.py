@@ -278,7 +278,7 @@ Data("SRM-USP840SA G-Piledriver", rules=["Blade License", "Miranium 10", "Lvl 41
 # Tempus Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
 Data("SRM-USP860SA G-Piledriver", rules=["Blade License", "Miranium 20", "Lvl 41", "Mechanical 5"], depends=["Chapter 9"]),
 # Libertas Glyph, Laser Light, Octopus Board, Qmoevan Capacitor
-Data("SRM-USP880SA G-Piledriver", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Mia is Missing!"]),
+Data("SRM-USP880SA G-Piledriver", rules=["Blade License", "Miranium 30", "Lvl 50"], depends=["Chapter 12", "Mia Is Missing!"]),
 # Dialek Glyph, Laser Light, Octopus Board, Quality Crank
 Data("SRM-USP940GG Dragoon-Lance", rules=["Blade License", "Miranium 10", "Lvl 41"], depends=["Chapter 12"]),
 # Tempus Glyph, Laser Light, Octopus Board, Quality Crank
