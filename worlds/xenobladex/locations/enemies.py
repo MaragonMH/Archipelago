@@ -101,7 +101,7 @@ Data("SG002: Slenna - Good Fortun", depends=["Good Fortun"], rules=["Lvl 40"]),
 Data("ER001: Emeroa - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 38"]),
 Data("HP001: Harriess - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 38"]),
 Data("JD001: Juda - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 38"]),
-Data("Rexoskell - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 40"]), # This entry applys to the second (lv54) fight in the mission
+Data("Rexoskell - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 54"]), # This entry applys to the second (lv54) fight in the mission
 Data("DE913: Dieara - Attack on Biahno Hills", depends=["Attack on Biahno Hills"], rules=["Lvl 31"]),
 Data("EN090503_NAME_F00_4", valid=False, rules=["Lvl 51"]),
 Data("Dolba the Wrecker - Professorial", depends=["Professorial"], rules=["Lvl 43"]),
