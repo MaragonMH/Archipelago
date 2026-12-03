@@ -110,12 +110,12 @@ Data("MO037: Moore - The Duel IV", depends=["The Duel IV"], rules=["Lvl 40"]),
 Data("Gi Zang - The Lurker", depends=["The Lurker"], rules=["Lvl 35"]), #lv36 Primordia version
 Data("EN090503_NAME_F00_5", valid=False, rules=["Lvl 51"]),
 Data("LV757: Lyvia - Fortun and Glory", depends=["Fortun and Glory"], valid=False, rules=["Lvl 39"]), # Requires Definian Downfall B route to access quest
-Data("Gwin_2 - Boot Camp", depends=["Boot Camp"], rules=["Lvl 40"]), # This entry applys to the second (lv46) fight in the mission
-Data("ST816: Stalio - Boze's Ignorance", rules=["Blade License", "Boze 4", "Lvl 44"], depends=["Chapter 9", "Prone Sweet Prone", "Nine Lives"]),  # depends Bozes Ignorance
-Data("Blood-king Gelvo Banth - The King of Fear", rules=["Blade License", "HB 2", "Noct 25", "Lvl 40"], depends=["Chapter 7", "Prone Sweet Prone", "BFFs", "Nine Lives"]), # depends The King of Fear
+Data("Gwin_2 - Boot Camp", depends=["Boot Camp"], rules=["Lvl 46"]), # This entry applys to the second (lv46) fight in the mission
+Data("ST816: Stalio - Boze's Ignorance", depends=["Bozes Ignorance"]),
+Data("Blood-king Gelvo Banth - The King of Fear", depends=["The King of Fear"]),
 Data("Running Shark - My Dream", depends=["My Dream"], rules=["Lvl 21"]),
 Data("Interfearence - Serial Thriller", depends=["Serial Thriller"], rules=["Lvl 57"]),
-Data("Alexa Special - Weaponized", rules=["Blade License", "Lvl 16"], depends=["Chapter 4"]),  # depends Weaponized
+Data("Alexa Special - Weaponized", depends=["Weaponized"]),
 Data("SN333: Jisanne - A False Hope", depends=["A False Hope"], rules=["Lvl 26"]),
 Data("Pawn Puge - Prim: Seaswept Base", rules=["Lvl 9"]),
 Data("Dagger Puge - Obli: Mesa Fortress", rules=["Lvl 11"]),

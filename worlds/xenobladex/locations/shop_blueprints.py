@@ -349,16 +349,12 @@ Data("284", valid=False),
 Data("Ares 70", rules=["Skell License", "Miranium 50", "Lvl 50"], depends=["Chapter 12"]),
 # Golden Yggralith Heart, Silver Vita Core, Crude Neilnail Mask, Seidr Control Device, Advanced Core, Upgraded Lens
 Data("Ares 90", rules=["Skell License", "Miranium 100", "Lvl 60"], depends=["Chapter 12"]),
-# TODO depends Climbing the Ladder. rule for FILE-SK-POLICE
 # Hidden Cantor Hoard, Galaxial Jewel, Multi-Wire
-Data("Police", rules=["Skell License", "Miranium 10", "HB 4", "Noct 25", "Lvl 40"], depends=["Chapter 9", "Prone Sweet Prone", "BFFs", "Nine Lives"]),
-# TODO depends Bozes Ignorance. rule for FILE-SK-DOZER
+Data("Police", rules=["Skell License", "Miranium 10"], depends=["Chapter 1", "Climbing the Ladder"]),
 # Advanced Thruster, New Cylinder, Standard Sensor Part
-Data("Dozer", rules=["Skell License", "Miranium 10", "Boze 4", "Lvl 44"], depends=["Chapter 9", "Prone Sweet Prone", "Nine Lives"]),
-# TODO depends Rapid Misfire. rule for FILE-SK-EXCAVATOR
+Data("Dozer", rules=["Skell License", "Miranium 10"], depends=["Chapter 1", "Bozes Ignorance"]),
 # Seidr Control Device, Obsidian Cluster, Reinforced Crank
-Data("Excavator", rules=["Skell License", "Miranium 10", "Lvl 50", "Alexa 4", "Quest Weaponized", "Quest What the Skell"], depends=["Chapter 11"]),
-# TODO depends Yelvs Partner. rule for FILE-R1306FC
+Data("Excavator", rules=["Skell License", "Miranium 10"], depends=["Chapter 1", "Rapid Misfire"]),
 # Golden Stabilizer, Rainbow Metal, Standard Coil
-Data("Delta Bliss", rules=["Miranium 10", "Obli 60", "Yelv 4", "Lvl 50", "Mimeosome Left Arm", "Mimeosome Left Leg", "Mimeosome Right Leg"], depends=["Chapter 11"]),
+Data("Delta Bliss", rules=["Miranium 10"], depends=["Chapter 1", "Yelvs Partner"]),
 ]
