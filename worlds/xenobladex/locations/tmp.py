@@ -14,6 +14,8 @@ tmp_data: list[Data] = [
     Data("Chapter 10", rules=["Sylv 15", "Lvl 39"], depends=["Chapter 9", "Manhunt"], pooled=False),
     Data("Chapter 11", rules=["Caul 10", "Lvl 45"], depends=["Chapter 10", "Boot Camp", "Nine Lives"], pooled=False),
     Data("Chapter 12", rules=["Lvl 50", "Flight Module"], depends=["Chapter 11", "A Girls Wings"], pooled=False),
-    Data("Telethia Plume", rules=["Lvl 30", "Blade License"], depends=["Chapter 4"], pooled=False),
-    Data("Yggralith Zero", rules=["Lvl 60", "Blade License"], depends=["Chapter 4"], pooled=False),
+    Data("Telethia Plume", rules=["Lvl 30", "Blade License"], depends=["Chapter 3"], pooled=False),
+    Data("Yggralith Zero", rules=["Lvl 60", "Blade License"], depends=["Chapter 3"], pooled=False),
+    Data("Neilnail Albus", rules=["Lvl 50", "Blade License"], depends=["Chapter 12"], pooled=False),
+    Data("Neilnail Furvus", rules=["Lvl 50", "Blade License"], depends=["Chapter 12"], pooled=False),
 ]
