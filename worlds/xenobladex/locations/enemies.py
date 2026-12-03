@@ -55,12 +55,12 @@ Data("Gradivus, the Headless Emperor - Obli: North Coast - Chp 12", rules=["Lvl 
 Data("Telethia, the Endbringer - Noct: Divine Roost", rules=["Lvl 99"], depends=["Chapter 12", "Divine Roost"]), # TAJ
 Data("HH100: Hierana - Mia Is Missing!", depends=["Mia Is Missing!"], rules=["Lvl 50"]),
 Data("Briggs - The Celeste Three", depends=["The Celeste Three"], rules=["Lvl 27"]),
-Data("Fosdyke - The Celeste Three", depends=["The Celeste Three"], rules=["Lvl 23"]),
-Data("Moorehouse - The Celeste Three", depends=["The Celeste Three"], rules=["Lvl 25"]),
+Data("Fosdyke - The Celeste Three", depends=["The Celeste Three"], rules=["Lvl 23"]), # other levels: 24
+Data("Moorehouse - The Celeste Three", depends=["The Celeste Three"], rules=["Lvl 25"]), # other levels: 26
 Data("Cross Qmoeva - Frontier Spirit", depends=["Frontier Spirit"], rules=["Lvl 22"]),
 Data("Lightning Strike - The Line of Fire", depends=["The Line of Fire"], rules=["Lvl 40"]),
-Data("Lineage - Shotgun Diplomacy", depends=["Shotgun Diplomacy"], rules=["Lvl 30"]),  # Accessbile earlier but missable
-Data("Brutal Prone - Predator and Prey", depends=["Predator and Prey"], rules=["Lvl 30"]),
+Data("Lineage - Shotgun Diplomacy", depends=["Shotgun Diplomacy"], rules=["Lvl 30"]),  # Accessbile earlier but missable. other levels: 33, 43
+Data("Brutal Prone - Predator and Prey", depends=["Predator and Prey"], rules=["Lvl 30"]), # other levels: 31
 Data("Blood Despair - Rise of the Blood Lobster", depends=["Rise of the Blood Lobster"], rules=["Lvl 60"]),
 Data("Grenade Pizza F - Murder Most Foul", depends=["Murder Most Foul"], rules=["Lvl 35"]),
 Data("Twin Qmoeva - Rites of Ruin", depends=["Rites of Ruin"], rules=["Lvl 30"]),
@@ -69,7 +69,7 @@ Data("Mujiba Falgo - Tree-mendous", depends=["Tree-mendous"], rules=["Lvl 17"]),
 Data("Galba Vassago - Here Come the Brides", depends=["Here Come the Brides"], rules=["Lvl 36"]),
 Data("Leroy's Ire - Forbidden Love", depends=["Forbidden Love"], valid=False, rules=["Lvl 38"]), # One of these two entrys will be missible
 Data("Loda Gorida - Forbidden Love", depends=["Forbidden Love"], valid=False, rules=["Lvl 38"]), # Should both be false?
-Data("Odsent - Training Day", depends=["Training Day"], rules=["Lvl 30"]),
+Data("Odsent - Training Day", depends=["Training Day"], rules=["Lvl 30"]), # other levels: 33
 Data("Slovity Pagus_1 - Slovity's Rampage", depends=["Slovitys Rampage"], rules=["Lvl 37"]),
 Data("MG062: Megisia - Slovity's Rampage", depends=["Slovitys Rampage"], rules=["Lvl 35"]),
 Data("MG068: Megisia - Slovity's Revenge", depends=["Slovitys Revenge"], rules=["Lvl 40"]),
@@ -78,11 +78,11 @@ Data("Nopopon Incarnate - The Divine Nopopon", depends=["The Divine Nopopon"], r
 Data("Napopon Incarnate - The Divine Nopopon", depends=["The Divine Nopopon"], rules=["Lvl 56"]),
 Data("Nipopon Incarnate - The Divine Nopopon", depends=["The Divine Nopopon"], rules=["Lvl 56"]),
 Data("Nupopon Incarnate - The Divine Nopopon", depends=["The Divine Nopopon"], rules=["Lvl 56"]),
-Data("Gi Ziorde - Two Warriors", depends=["Two Warriors"], rules=["Lvl 40"]),
+Data("Gi Ziorde - Two Warriors", depends=["Two Warriors"], rules=["Lvl 40"]), # other levels: 48
 Data("EN090503_NAME_F00_1", valid=False, rules=["Lvl 51"]),
 Data("EN090503_NAME_F00_2", valid=False, rules=["Lvl 51"]),
-Data("Gi Ziordo - Two Warriors", depends=["Two Warriors"], rules=["Lvl 40"]),
-Data("Zo Zazhi - A Dish Served Cold", depends=["A Dish Served Cold"], rules=["Lvl 39"]), 
+Data("Gi Ziordo - Two Warriors", depends=["Two Warriors"], rules=["Lvl 40"]), # other levels: 48
+Data("Zo Zazhi - A Dish Served Cold", depends=["A Dish Served Cold"], rules=["Lvl 39"]), # other levels: 50
 Data("Sazon Caladar - Leaving the Nest", depends=["Leaving the Nest"], rules=["Lvl 40"]),
 Data("Soghu Caladar - Leaving the Nest", depends=["Leaving the Nest"], rules=["Lvl 40"]),
 Data("De Ezich - Leaving the Nest", depends=["Leaving the Nest"], valid=False, rules=["Lvl 40"]), # Missible depending on option in quest
@@ -101,13 +101,13 @@ Data("SG002: Slenna - Good Fortun", depends=["Good Fortun"], rules=["Lvl 40"]),
 Data("ER001: Emeroa - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 38"]),
 Data("HP001: Harriess - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 38"]),
 Data("JD001: Juda - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 38"]),
-Data("Rexoskell - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 54"]), # This entry applys to the second (lv54) fight in the mission
+Data("Rexoskell - Definian Downfall", depends=["Definian Downfall"], rules=["Lvl 54"]), # This entry applys to the second (lv54) fight in the mission. other levels: 40, 50, 55
 Data("DE913: Dieara - Attack on Biahno Hills", depends=["Attack on Biahno Hills"], rules=["Lvl 31"]),
 Data("EN090503_NAME_F00_4", valid=False, rules=["Lvl 51"]),
 Data("Dolba the Wrecker - Professorial", depends=["Professorial"], rules=["Lvl 43"]),
-Data("Gadd - Professorial", depends=["Professorial"], rules=["Lvl 19"]), #lv19 Sylvalum version
+Data("Gadd - Professorial", depends=["Professorial"], rules=["Lvl 19"]), #lv19 Sylvalum version. other levels: 25
 Data("MO037: Moore - The Duel IV", depends=["The Duel IV"], rules=["Lvl 40"]),
-Data("Gi Zang - The Lurker", depends=["The Lurker"], rules=["Lvl 35"]), #lv36 Primordia version
+Data("Gi Zang - The Lurker", depends=["The Lurker"], rules=["Lvl 36"]), #lv36 Primordia version. other levels: 35, 40, 42, 49
 Data("EN090503_NAME_F00_5", valid=False, rules=["Lvl 51"]),
 Data("LV757: Lyvia - Fortun and Glory", depends=["Fortun and Glory"], valid=False, rules=["Lvl 39"]), # Requires Definian Downfall B route to access quest
 Data("Gwin_2 - Boot Camp", depends=["Boot Camp"], rules=["Lvl 46"]), # This entry applys to the second (lv46) fight in the mission
@@ -1142,7 +1142,7 @@ Data("Grav Raptor Seidr - Caul: FN Site 508", rules=["Flight Module", "Lvl 47"])
 Data("EN090503_NAME_F00_257", valid=False, rules=["Lvl 51"]),
 Data("EN090503_NAME_F00_258", valid=False, rules=["Lvl 51"]),
 Data("EN090503_NAME_F00_259", valid=False, rules=["Lvl 51"]),
-Data("Autosentry - Good Neighbors", depends=["Good Neighbors"], rules=["Lvl 30"]),
+Data("Autosentry - Good Neighbors", depends=["Good Neighbors"], rules=["Lvl 30"]), # other levels: 31, 48
 Data("Autosentry Mk.II - The Gauntlet", depends=["The Gauntlet"], rules=["Lvl 60"]),
 Data("Buster Emperor Qmoeva - Caul: FN Site 505 - Rare", rules=["Flight Module", "Lvl 43"]),  # maybe with less
 Data("Duel Emperor Qmoeva - Caul: Sunset Falls - Rare", rules=["Flight Module", "Lvl 43"]),  # maybe with less
